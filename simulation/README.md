@@ -41,7 +41,23 @@ El panel **Armado guiado** te lleva por 71 pasos y 52 cables, divididos en etapa
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/wenzel-lab/BioTilt-Rotator?quickstart=1)
 
-Haz clic en el botón y luego en **Create codespace**. En ~1–2 minutos se abre el simulador en una pestaña nueva (español, puerto 8765). Para el inglés: pestaña **Ports** → ícono del globo junto al puerto 8766.
+1. Haz clic en el botón de arriba y luego en **Create codespace** (inicia sesión en GitHub si lo pide).
+2. **Espera 3–5 minutos la primera vez** (alrededor de 1 minuto las siguientes). Se abre un VS Code en línea que instala el compilador; puedes ver el avance en el panel **TERMINAL**, abajo.
+3. Abre la pestaña **PORTS**, junto a TERMINAL, en la parte de abajo de la ventana.
+4. Pasa el mouse sobre el puerto que quieras y haz clic en el **ícono del globo 🌐** (*Open in Browser*):
+   - **8765** → simulador en **español**
+   - **8766** → simulador en **inglés**
+
+   Si todavía no aparecen los puertos, espera un poco más: aparecen cuando el simulador ya arrancó.
+5. Al terminar, detén el codespace en [github.com/codespaces](https://github.com/codespaces) → **⋯** → **Stop codespace**. También se detiene solo tras 30 minutos sin uso. Para volver otro día, entra a esa misma página y reanuda tu codespace en vez de crear uno nuevo.
+
+**Si después de ~5 minutos no aparece nada en PORTS**, inícialo a mano en la TERMINAL:
+```sh
+cd /workspaces/BioTilt-Rotator/simulation && python3 simulador/server.py
+```
+y luego haz clic en el globo junto a 8765 en PORTS.
+
+Codespaces usa las horas gratis mensuales de la cuenta de GitHub que lo abre.
 
 ### Abrirlo en tu computador
 
