@@ -37,6 +37,14 @@ El panel **Armado guiado** te lleva por 71 pasos y 52 cables, divididos en etapa
 
 ## Cómo usarlo
 
+### Abrirlo en línea (sin instalar nada)
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/wenzel-lab/BioTilt-Rotator?quickstart=1)
+
+Haz clic en el botón y luego en **Create codespace**. En ~1–2 minutos se abre el simulador en una pestaña nueva (español, puerto 8765). Para el inglés: pestaña **Ports** → ícono del globo junto al puerto 8766.
+
+### Abrirlo en tu computador
+
 ### Requisitos
 - **Python 3** (sin paquetes extra).
 - Un **compilador de C++**:
@@ -46,7 +54,9 @@ El panel **Armado guiado** te lleva por 71 pasos y 52 cables, divididos en etapa
 - Un navegador moderno (Chrome, Firefox, Edge o Safari).
 
 ### Iniciar
+Desde la raíz del repositorio:
 ```sh
+cd simulation
 python3 simulador/server.py
 ```
 Luego abre **http://localhost:8765** en el navegador.
@@ -58,7 +68,7 @@ Luego abre **http://localhost:8765** en el navegador.
 ### Versión en inglés
 Todo el simulador está traducido en la carpeta [`english/`](english/): la página, el armado guiado, los mensajes de revisión y el firmware (con nombres de variables en inglés). Para abrirla:
 ```sh
-cd english
+cd simulation/english
 python3 simulator/server.py
 ```
 Luego abre **http://localhost:8766**. Usa un puerto distinto al español (8765), así que las dos versiones pueden estar abiertas a la vez sin mezclarse.

@@ -1,6 +1,12 @@
 # BioTilt-Rotator
 Compact, incubator-compatible tube rotator for microbiology. Inclined rotation keeps cultures mixed without inverting open tubes. Gentle, continuous motion supports growth and aeration with minimal disturbance. Open-source design for easy fabrication and customization.
 
+## Try the wiring simulator online
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/wenzel-lab/BioTilt-Rotator?quickstart=1)
+
+Click the button, then **Create codespace**. After ~1–2 minutes the simulator opens in a new browser tab (Spanish, port 8765). For the English version, open the **Ports** tab and click the globe icon next to port 8766. Details in [`simulation/`](simulation/README.md).
+
 ## Repository layout
 
 | Folder | Contents |

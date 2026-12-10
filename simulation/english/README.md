@@ -37,6 +37,14 @@ The **Guided build** panel walks you through 71 steps and 52 wires, split into s
 
 ## How to use it
 
+### Open it online (nothing to install)
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/wenzel-lab/BioTilt-Rotator?quickstart=1)
+
+Click the button, then **Create codespace**. After ~1–2 minutes the Spanish simulator opens in a new tab (port 8765). For English: **Ports** tab → globe icon next to port 8766.
+
+### Run it on your computer
+
 ### Requirements
 - **Python 3** (no extra packages).
 - A **C++ compiler**:
@@ -48,13 +56,13 @@ The **Guided build** panel walks you through 71 steps and 52 wires, split into s
 ### Start
 From the repository root:
 ```sh
-cd english
+cd simulation/english
 python3 simulator/server.py
 ```
 Then open **http://localhost:8766** in the browser. The Spanish version uses port 8765, so both can run at the same time without mixing up.
 
 **Other ways:**
-- **macOS:** double-click `english/open-simulator.command`, or double-click `abrir-simulador.command` in the repository root and choose **2) English**.
+- **macOS:** double-click `english/open-simulator.command`, or double-click `simulation/abrir-simulador.command` and choose **2) English**.
 - **VS Code** (with the repository root open): Terminal → Run Task… → **BioTilt Simulator (English)**.
 
 To use another compiler: `CXX=g++ python3 simulator/server.py` (from the `english` folder).

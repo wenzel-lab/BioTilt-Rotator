@@ -1,0 +1,19 @@
+{
+  // Opens the BioTilt wiring simulator in GitHub Codespaces.
+  // Spanish: port 8765 (opens automatically) · English: port 8766 (see the Ports tab).
+  "name": "BioTilt Rotator simulator",
+  "image": "mcr.microsoft.com/devcontainers/python:3",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends clang",
+  "postAttachCommand": {
+    "simulador-es": "cd simulation && python3 simulador/server.py --port 8765",
+    "simulator-en": "cd simulation/english && python3 simulator/server.py --port 8766"
+  },
+  "forwardPorts": [8765, 8766],
+  "portsAttributes": {
+    "8765": { "label": "Simulador (español)", "onAutoForward": "openBrowser" },
+    "8766": { "label": "Simulator (English)", "onAutoForward": "notify" }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": ["simulation/README.md"] }
+  }
+}
