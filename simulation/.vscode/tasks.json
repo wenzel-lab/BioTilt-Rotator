@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Simulador BioTilt",
+      "type": "shell",
+      "command": "python3 simulador/server.py",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "cpp",
+        "fileLocation": "absolute",
+        "pattern": {
+          "regexp": "^(.*\\.(?:cpp|h)):(\\d+):(\\d+):\\s+(warning|error):\\s+(.*)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "severity": 4,
+          "message": 5
+        },
+        "background": {
+          "activesBegin": "^\\[sim\\] (cambio detectado|compilar)",
+          "beginsPattern": "^\\[sim\\] cambio detectado",
+          "endsPattern": "^\\[sim\\] compilar .*: (OK|ERROR)"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "BioTilt Simulator (English)",
+      "type": "shell",
+      "command": "python3 simulator/server.py",
+      "options": {
+        "cwd": "${workspaceFolder}/english"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "cpp",
+        "fileLocation": "absolute",
+        "pattern": {
+          "regexp": "^(.*\\.(?:cpp|h)):(\\d+):(\\d+):\\s+(warning|error):\\s+(.*)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "severity": 4,
+          "message": 5
+        },
+        "background": {
+          "activesBegin": "^\\[sim\\] (change detected|build)",
+          "beginsPattern": "^\\[sim\\] change detected",
+          "endsPattern": "^\\[sim\\] build .*: (OK|ERROR)"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

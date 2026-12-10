@@ -9,6 +9,8 @@ Compact, incubator-compatible tube rotator for microbiology. Inclined rotation k
 | [`software/`](software/README.md) | ESP32 firmware (PlatformIO) |
 | [`documents/`](documents/README.md) | Datasheets, validation experiments, user guide |
 | [`references/`](references/README.md) | Commercial devices and literature on rotation speed and its effect on cultures |
+| [`replicate/`](replicate/README.md) | Step-by-step build guide: materials, wiring, firmware, adjustments, troubleshooting and portable battery (Spanish + [English](replicate/english/README.md)) |
+| [`simulation/`](simulation/README.md) | Guided wiring simulator that runs locally in the browser (Spanish + [English](simulation/english/README.md)) |
 
 ## Quick facts (prototype)
 
