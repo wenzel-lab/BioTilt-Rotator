@@ -44,6 +44,7 @@ flowchart LR
 
 | # | Documento | Qué aprendes |
 |---|---|---|
+| 0 | [Introducción](docs/00-introduccion.md) | Qué problema resuelve el equipo, antecedentes y referencias |
 | 1 | [Materiales](docs/01-materiales.md) | Qué comprar y para qué sirve cada pieza |
 | 2 | [Conceptos clave](docs/02-conceptos.md) | Voltaje, GND, pulsos, ADC, micropasos, multiplexado… |
 | 3 | [Armado paso a paso](docs/03-armado-paso-a-paso.md) | Cada cable, en orden, con pruebas entre etapas |
@@ -115,7 +116,7 @@ La caja, el soporte del motor, el eje y los discos portatubos están diseñados 
 ```
 BioTiltRotator_Replicate/
 ├── README.md                ← estás aquí
-├── docs/                    ← la guía, en orden (01 a 07)
+├── docs/                    ← la introducción (00) y la guía, en orden (01 a 07)
 ├── english/                 ← versión completa en inglés (guía + firmware)
 └── firmware/                ← proyecto de PlatformIO
     ├── platformio.ini       ← define los 4 programas

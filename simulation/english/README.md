@@ -2,6 +2,8 @@
 
 > 🇪🇸 **Versión en español:** en la [raíz del repositorio](../README.md).
 
+> 📖 **Scientific context:** what problem the BioTilt Rotator solves, its open hardware antecedents and the references are in [`introduction.md`](introduction.md).
+
 Build the circuit of the **BioTilt Rotator** (a lab tube rotator) **wire by wire** on a 3D breadboard, with an explanation of each electronics concept right when you need it. At the end you'll have the complete circuit running the **real firmware**, without buying anything and with no risk of burning components.
 
 It's designed for people who are **just getting started with electronics**. When you finish, you can build it in real life with the guide in the **BioTiltRotator_Replicate** repository.

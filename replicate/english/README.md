@@ -44,6 +44,7 @@ flowchart LR
 
 | # | Document | What you learn |
 |---|---|---|
+| 0 | [Introduction](docs/00-introduction.md) | What problem the device solves, antecedents and references |
 | 1 | [Materials](docs/01-materials.md) | What to buy and what each part is for |
 | 2 | [Key concepts](docs/02-concepts.md) | Voltage, GND, pulses, ADC, microstepping, multiplexing… |
 | 3 | [Step-by-step assembly](docs/03-step-by-step-assembly.md) | Every wire, in order, with tests between stages |
@@ -115,7 +116,7 @@ The enclosure, the motor mount, the shaft and the tube discs are designed in Ons
 ```
 english/
 ├── README.md                ← you are here
-├── docs/                    ← the guide, in order (01 to 07)
+├── docs/                    ← the introduction (00) and the guide, in order (01 to 07)
 └── firmware/                ← PlatformIO project
     ├── platformio.ini       ← defines the 4 programs
     └── src/

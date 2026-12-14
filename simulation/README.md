@@ -6,6 +6,8 @@ Arma el circuito del **BioTilt Rotator** (un rotador de tubos de laboratorio) **
 
 Está pensado para personas que **recién empiezan en electrónica**. Cuando termines, puedes armarlo en la vida real con la guía del repositorio **BioTiltRotator_Replicate**.
 
+> 📖 **Contexto científico:** qué problema resuelve el BioTilt Rotator, sus antecedentes en hardware abierto y las referencias están en [`introduccion.md`](introduccion.md).
+
 ---
 
 ## Qué vas a hacer
